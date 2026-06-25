@@ -1,0 +1,19 @@
+RUBRIC: STUDENT GRADE MANAGEMENT & ANALYTICS PIPELINE (100 Points Total)
+
+1. SYSTEM ARCHITECTURE & SYNTAX (30 Points)
+- 15 Points: Correct class blueprints ('Student', 'Classroom') containing encapsulated private/protected structures.
+- 15 Points: Implements complete functional requirements: adding grades, calculating weighted averages, and generating student profiles.
+
+2. LOGICAL COMPLETENESS & DATA PROCESSING (40 Points)
+- 20 Points: Calculates accurate weighted averages using dictionaries or tuples, applying strict data-type compliance filters.
+- 20 Points: Correct logical calculations when fetching statistical aggregates (class average, highest score, lowest score) from a nested database structure.
+
+3. ROBUSTNESS & ERROR BOUNDARIES (20 Points)
+- 10 Points: Gracefully handles edge cases like calling calculations or summaries on an empty dataset without breaking or throwing ZeroDivisionError.
+- 10 Points: Robust inputs monitoring—filters out invalid range grades (e.g., values less than 0 or greater than 100) or non-numeric elements without program failure.
+
+4. READABILITY & DESIGN STANDARDS (10 Points)
+- 10 Points: Uses clean variable layouts, clear indentation structures, informative function documentation docstrings, and type hinting rules.
+
+PENALTY CRITERIA:
+- Deduct 15 points if statistical methods crash when dealing with empty data structures or if range validations are completely omitted.
